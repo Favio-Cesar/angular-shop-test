@@ -1,0 +1,58 @@
+@use "_variables.scss" as *;
+:host {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height:80%;  
+}
+.store-header {
+  max-width: 400px;
+  width: 100%;
+  box-shadow: 0 3px 5px -1px rgba(0, 0, 0, 0.2), 0 6px 10px 0 rgba(0, 0, 0, 0.14), 0 1px 18px 0 rgba(0, 0, 0, 0.12);
+  border-radius: 8px;
+  overflow: hidden;
+}
+.store-header__content {
+  padding: 1rem;
+
+  h2 {
+    margin: 0 0 1rem 0;
+    color: $c-text-main;
+    font-weight: 400;
+    font-size: 24px;
+    text-align: center;
+  }
+  .login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    &__error{
+        color:#de4646;
+        font-weight:500;
+    }
+    mat-form-field {
+      width: 100%;
+      .mat-mdc-form-field {
+        font-size: 16px;
+      }
+    }
+    .form-actions {      
+      button {
+        padding: 0.5rem 1rem;
+        font-size: 1rem;    
+      }
+      .mat-mdc-raised-button {
+        background-color: $c-text-main;
+        color: white;
+        border-radius: 0.5rem;
+        text-transform: uppercase;
+        font-weight: 200;
+      }
+      .mat-mdc-button {
+        color: $c-text-main;
+        text-transform: uppercase;
+        
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+<mat-card class="product-row" >
+  <img mat-card-image [src]="product.image" alt="{{ product.title }}" class="product-row__image"/>
+  <mat-card-header>    
+    <mat-card-title class="product-row__text">{{ product.title }}</mat-card-title>
+    <mat-card-subtitle>{{ product.country }}</mat-card-subtitle>
+  </mat-card-header>
+  <mat-card-content class="product-row__text">
+    <p>{{ product.description }}</p>
+  </mat-card-content>
+  <mat-divider></mat-divider>
+  <mat-card-actions class="product-row__actions">
+    <div class="product-row__info">
+      <span class="product-row__price">€{{ product.price }}</span>
+      <button mat-raised-button color="warn" (click)="removeFromCart(product.id)">
+        Eliminar
+      </button>
+    </div>
+  </mat-card-actions>
+</mat-card>

@@ -1,0 +1,29 @@
+@use "_mixins.scss" as *;
+@use "_variables.scss" as *;
+.product-row {
+  @include flexbox($alignItems: center);
+  height: 8rem;
+  overflow: hidden;
+  &__image {
+    height: 100%;
+    border-radius: 0.7rem;
+  }
+  &__text {
+    @include selectable();
+  }
+  &__info {
+    @include flexbox($direction: column);
+    @include selectable();
+    text-align: center;
+    gap: 0.5rem;
+    font-weight: 100;
+  }
+  &__price {
+    font-weight: 300;
+    font-size: 2rem;
+    @include selectable();
+  }
+}
+.mdc-card {
+  background-color: $c-accent;
+}

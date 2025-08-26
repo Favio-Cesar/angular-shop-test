@@ -1,0 +1,18 @@
+@use "_variables.scss" as *;
+.account-menu {
+  &__button {
+    color: rgba(0, 0, 0, 0.7);
+    transition: color 0.2s;
+    height: 4rem;
+    width: 4rem;
+    &:hover {
+      color: $c-secondary;
+      background-color: $c-accent;
+    }
+    &--icon {
+      font-size: 3rem;
+      height: 3rem;
+      width: 3rem;
+    }
+  }
+}

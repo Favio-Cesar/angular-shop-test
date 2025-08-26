@@ -1,0 +1,8 @@
+@use "_variables.scss" as *;
+html, body { height: 100%; user-select:none}
+body {
+  margin: 0;
+  font-family: Roboto, "Helvetica Neue", sans-serif;
+  background-color: $c-background-light;
+}
+

@@ -1,0 +1,42 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "favio",
+      "email": "favio@q.com",
+      "password": "123"
+    },
+    {
+      "id": "2",
+      "username": "jane_smith",
+      "email": "jane.smith@example.com",
+      "password": "hashed_password_456"
+    },
+    {
+      "id": "3",
+      "username": "alice_wonder",
+      "email": "alice.wonder@example.com",
+      "password": "hashed_password_789"
+    }
+  ],
+  "carts": [
+    {
+      "id": "1",
+      "userId": 1,
+      "productIds": []
+    },
+    {
+      "id": "2",
+      "userId": 2,
+      "productIds": []
+    },
+    {
+      "id": "3",
+      "userId": 3,
+      "productIds": [
+        2,
+        4
+      ]
+    }
+  ]
+}

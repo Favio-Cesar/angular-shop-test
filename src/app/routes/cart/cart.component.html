@@ -1,0 +1,21 @@
+<mat-card class="store-header">
+  <mat-card-content class="store-header__content">
+    <h2>Carrito de la compra</h2>
+    <ng-container *ngIf="cartProducts && cartProducts.length > 0; else emptyCart">
+      <span class="store-header__content--products">
+        <app-product-row
+          *ngFor="let product of cartProducts"
+          [product]="product"
+          (cartUpdated)="onCartUpdated()"
+          [@slideInBlurredBottom]
+        ></app-product-row>
+      </span>
+      <span class="store-header__price">
+        Total: €{{ cartTotal }}
+      </span>
+    </ng-container>
+    <ng-template #emptyCart>
+      <p>El carrito está vacío</p>
+    </ng-template>
+  </mat-card-content>
+</mat-card>

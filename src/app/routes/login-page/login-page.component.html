@@ -1,0 +1,22 @@
+ <mat-card class="store-header">
+            <mat-card-content class="store-header__content">
+                <h2>Iniciar Sesión</h2>
+    <form [formGroup]="form" (ngSubmit)="submit()" class="login-form">
+                    <mat-form-field appearance="outline">
+                        <mat-label>Correo Electrónico</mat-label>
+                        <input matInput type="email" placeholder="tu@correo.com" formControlName="email" required>
+                    </mat-form-field>
+                    <mat-form-field appearance="outline">
+                        <mat-label>Contraseña</mat-label>
+                        <input matInput type="password" formControlName="password" required>
+                        
+                    </mat-form-field>
+                    <div *ngIf="error" class="login-form__error">
+                      {{ error }}
+                    </div>
+                    <div class="form-actions">
+                        <button mat-raised-button color="primary" type="submit">Iniciar Sesión</button>                        
+                    </div>
+                </form>
+            </mat-card-content>
+</mat-card>

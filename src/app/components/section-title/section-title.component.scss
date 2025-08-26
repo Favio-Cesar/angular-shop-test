@@ -1,0 +1,10 @@
+@use "_variables.scss" as *;
+@use "_mixins.scss" as *;
+.heading {
+  background-color: $c-accent;
+  color: $c-text-main;
+  @include flexbox($justifyContent:space-between);
+  &__header{
+      padding:0.5rem;
+  }
+}

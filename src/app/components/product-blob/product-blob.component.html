@@ -1,0 +1,36 @@
+<ng-container *ngIf="products" >
+  <span class="product-blob__container">
+    <mat-card *ngFor="let product of products " [@slideInBlurredBottom]>
+      <mat-card-header>
+        <mat-card-title class="product-blob__info--title">{{ product.title }}</mat-card-title>
+        <mat-card-subtitle>{{ product.country }}</mat-card-subtitle>
+      </mat-card-header>
+        <img
+          mat-card-image
+          [src]="product.image"
+          alt="{{ product.title }}"
+        />
+      <mat-card-content class="product-blob__info--description">
+        <p>{{ product.description }}</p>
+      </mat-card-content>
+      <mat-divider></mat-divider>
+      <mat-card-actions class="product-blob__actions">
+        <div class="product-blob__info">
+          <span class="product-blob__price">
+            €{{ product.price  }}
+          </span>      
+            <mat-chip
+              [color]="product.quantity > 0 ? 'primary' : 'warn'"
+              selected>
+              {{ product.quantity > 0
+                 ? 'stock (' + product.quantity + ')'
+                 : 'Agotado' }}
+            </mat-chip>      
+        </div>
+        <button mat-raised-button color="primary"  (click)="addToCart(product.id)">
+          Comprar
+        </button>
+      </mat-card-actions>
+    </mat-card>
+  </span>  
+</ng-container>

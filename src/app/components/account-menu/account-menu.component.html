@@ -1,0 +1,23 @@
+<button
+  mat-icon-button
+  [matMenuTriggerFor]="accountMenu"
+  class="account-menu__button"
+  matTooltip="Mi cuenta"
+>
+  <mat-icon [matBadgeHidden] = "cartItemCount <= 0" aria-hidden="false"
+    matBadge="{{ cartItemCount }}" matBadgeColor="warn"
+    class="account-menu__button--icon">
+    account_circle
+  </mat-icon>
+</button>
+
+<mat-menu #accountMenu="matMenu" class="account-menu__panel">
+  <a mat-menu-item  href="login" (click)="onLoginLogout()">
+    <mat-icon>{{ isLoggedIn ? 'logout' : 'login' }}</mat-icon>
+    <span>{{ isLoggedIn ? 'Cerrar sesión' : 'Iniciar sesión' }}</span>
+  </a>
+  <a mat-menu-item *ngIf="isLoggedIn" href="cart">
+    <mat-icon>shopping_cart</mat-icon>
+    <span>Mi carrito</span>
+  </a>
+</mat-menu>

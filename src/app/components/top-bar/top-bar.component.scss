@@ -1,0 +1,20 @@
+@use "_variables.scss" as *;
+@use "_mixins.scss" as *;
+.store-header {
+  background-color: $c-primary;
+  color: $c-text-main;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+  margin: 0.5rem;
+  &__title {
+    font-size: 2.5rem;
+    font-weight: 200;    
+  }
+  &__content {
+    @include flexbox($justifyContent:space-between, $alignItems:center, $wrap:wrap);
+    padding:0.5rem;
+    gap:1.5rem;
+  }
+}
+a {
+  text-decoration: none;
+}

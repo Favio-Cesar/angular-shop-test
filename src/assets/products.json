@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1,
+    "title": "Xiaomi 14",
+    "image": "https://placehold.co/300x300?text=Xiaomi+14",
+    "description": "Smartphone con pantalla AMOLED de 6.36'', procesador Snapdragon 8 Gen 2, 12 GB de RAM y cámara principal de 50 MP.",
+    "price": 749,
+    "quantity": 45,
+    "country": "china",
+    "offer": 10
+  },
+  {
+    "id": 2,
+    "title": "Apple iPhone 13",
+    "image": "https://placehold.co/300x300?text=iPhone+13",
+    "description": "Móvil con chip A15 Bionic, pantalla Super Retina XDR de 6.1'', cámara dual y resistencia al agua IP68.",
+    "price": 799,
+    "quantity": 30,
+    "country": "usa",
+    "offer": 5
+  },
+  {
+    "id": 3,
+    "title": "Samsung Galaxy S21",
+    "image": "https://placehold.co/300x300?text=Galaxy+S21",
+    "description": "Equipo con procesador Exynos 2100, pantalla Dynamic AMOLED 2X de 120 Hz y sistema de triple cámara de 64 MP.",
+    "price": 699,
+    "quantity": 25,
+    "country": "south korea",
+    "offer": 15
+  },
+  {
+    "id": 4,
+    "title": "MacBook Air M2",
+    "image": "https://placehold.co/300x300?text=MacBook+Air+M2",
+    "description": "Ultrabook de 13.6'' con chip M2, hasta 18 horas de batería y diseño metálico ultraligero.",
+    "price": 1199,
+    "quantity": 20,
+    "country": "usa",
+    "offer": 12
+  },
+  {
+    "id": 5,
+    "title": "Dell XPS 13",
+    "image": "https://placehold.co/300x300?text=Dell+XPS+13",
+    "description": "Portátil con pantalla InfinityEdge de 13.4'', procesador Intel Core i7 de 11ª generación y 16 GB de RAM.",
+    "price": 999,
+    "quantity": 15,
+    "country": "usa",
+    "offer": 8
+  },
+  {
+    "id": 6,
+    "title": "Sony WH-1000XM4",
+    "image": "https://placehold.co/300x300?text=WH-1000XM4",
+    "description": "Auriculares inalámbricos con cancelación de ruido líder en la industria y hasta 30 horas de autonomía.",
+    "price": 279,
+    "quantity": 50,
+    "country": "japan",
+    "offer": 20
+  },
+  {
+    "id": 7,
+    "title": "Bose QuietComfort 35 II",
+    "image": "https://placehold.co/300x300?text=QC35+II",
+    "description": "Auriculares con Bluetooth y Google Assistant integrado, equipados con cancelación activa de ruido.",
+    "price": 299,
+    "quantity": 40,
+    "country": "usa",
+    "offer": 10
+  },
+  {
+    "id": 8,
+    "title": "Sony PlayStation 5",
+    "image": "https://placehold.co/300x300?text=PS5",
+    "description": "Consola de última generación con SSD de alta velocidad, soporte 4K y 3D Audio para inmersión total.",
+    "price": 499,
+    "quantity": 10,
+    "country": "japan",
+    "offer": 0
+  },
+  {
+    "id": 9,
+    "title": "Xbox Series X",
+    "image": "https://placehold.co/300x300?text=Xbox+Series+X",
+    "description": "Consola con GPU de 12 TFLOPS, SSD de 1 TB y retrocompatibilidad con miles de juegos de generaciones anteriores.",
+    "price": 499,
+    "quantity": 12,
+    "country": "usa",
+    "offer": 0
+  },
+  {
+    "id": 10,
+    "title": "Nintendo Switch",
+    "image": "https://placehold.co/300x300?text=Switch",
+    "description": "Consola híbrida portátil con pantalla multitáctil de 6.2'', Joy-Con desmontables y batería de hasta 9 horas.",
+    "price": 299,
+    "quantity": 35,
+    "country": "japan",
+    "offer": 5
+  },
+  {
+    "id": 11,
+    "title": "LG OLED55CX",
+    "image": "https://placehold.co/300x300?text=LG+OLED55CX",
+    "description": "Televisor OLED 55'' 4K con procesador α9 Gen 3, Dolby Vision IQ y Dolby Atmos integrado.",
+    "price": 1299,
+    "quantity": 8,
+    "country": "south korea",
+    "offer": 18
+  },
+  {
+    "id": 12,
+    "title": "Samsung QLED65Q80A",
+    "image": "https://placehold.co/300x300?text=QLED65Q80A",
+    "description": "Smart TV QLED 65'' 4K con procesador Quantum 4K, HDR10+ y sistema de altavoces OTS.",
+    "price": 1099,
+    "quantity": 10,
+    "country": "south korea",
+    "offer": 15
+  },
+  {
+    "id": 13,
+    "title": "GoPro HERO10 Black",
+    "image": "https://placehold.co/300x300?text=HERO10+Black",
+    "description": "Cámara deportiva 5.3K/60 fps, estabilización HyperSmooth 4.0 y sumergible hasta 10 m sin carcasa.",
+    "price": 399,
+    "quantity": 22,
+    "country": "usa",
+    "offer": 7
+  },
+  {
+    "id": 14,
+    "title": "Canon EOS R5",
+    "image": "https://placehold.co/300x300?text=EOS+R5",
+    "description": "Cámara mirrorless full-frame de 45 MP, vídeo 8K y enfoque automático Dual Pixel CMOS AF II.",
+    "price": 3899,
+    "quantity": 5,
+    "country": "japan",
+    "offer": 3
+  },
+  {
+    "id": 15,
+    "title": "Nikon D850",
+    "image": "https://placehold.co/300x300?text=D850",
+    "description": "Réflex digital full-frame de 45.7 MP, rango ISO de 64–25600 y grabación 4K UHD a 30 fps.",
+    "price": 2999,
+    "quantity": 6,
+    "country": "japan",
+    "offer": 4
+  },
+  {
+    "id": 16,
+    "title": "Amazon Echo Dot (4ª gen)",
+    "image": "https://placehold.co/300x300?text=Echo+Dot+4",
+    "description": "Altavoz inteligente con Alexa, diseño esférico compacto y sonido mejorado para cualquier estancia.",
+    "price": 49,
+    "quantity": 100,
+    "country": "usa",
+    "offer": 25
+  },
+  {
+    "id": 17,
+    "title": "Google Nest Hub",
+    "image": "https://placehold.co/300x300?text=Nest+Hub",
+    "description": "Pantalla inteligente de 7'' con Google Assistant, control domótico y sensor de luz adaptativo.",
+    "price": 99,
+    "quantity": 60,
+    "country": "usa",
+    "offer": 10
+  },
+  {
+    "id": 18,
+    "title": "Fitbit Charge 5",
+    "image": "https://placehold.co/300x300?text=Charge+5",
+    "description": "Pulsera de actividad con monitor de frecuencia cardíaca, GPS integrado y seguimiento del sueño.",
+    "price": 149,
+    "quantity": 70,
+    "country": "usa",
+    "offer": 20
+  },
+  {
+    "id": 19,
+    "title": "Garmin Fenix 6 Pro",
+    "image": "https://placehold.co/300x300?text=Fenix+6+Pro",
+    "description": "Reloj multideporte con mapas integrados, sensor de pulso óptico y autonomía de 14 días en modo smartwatch.",
+    "price": 599,
+    "quantity": 18,
+    "country": "usa",
+    "offer": 12
+  },
+  {
+    "id": 20,
+    "title": "JBL Flip 5",
+    "image": "https://placehold.co/300x300?text=Flip+5",
+    "description": "Altavoz Bluetooth portátil, resistente al agua IPX7 y batería de 12 horas de reproducción continua.",
+    "price": 119,
+    "quantity": 55,
+    "country": "usa",
+    "offer": 15
+  }
+]
